@@ -1,0 +1,147 @@
+{
+  "note": "Timing, lattice-node indices and eigenvector signs are not checked. Sign-sensitive random controls may differ across numerical libraries.",
+  "absolute_tolerance": 1e-08,
+  "files": {
+    "trayectorias.csv": {
+      "Adam": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 2.3869795029440866e-15,
+          "test": 1.718208908485508e-13,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Azar_H": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 4.3884840206231956e-11,
+          "test": 4.934627706454364e-11,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Malla_H": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 1.4906131884373508e-11,
+          "test": 1.3496093131948328e-11,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Malla_Q": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 9.159339953157541e-16,
+          "test": 2.4702462297909733e-15,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Momentum": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 2.220446049250313e-16,
+          "test": 2.220446049250313e-16,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Xavier25": {
+        "matched_rows": 2640,
+        "max_absolute_difference": {
+          "train": 3.9065972678997696e-15,
+          "test": 4.093947403305265e-15,
+          "train_acc": 0.0,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      }
+    },
+    "validacion.csv": {
+      "Adam": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 2.3592239273284576e-16,
+          "test": 3.191891195797325e-16,
+          "valid": 1.0269562977782698e-15,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Azar_H": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 6.590450407628623e-12,
+          "test": 6.091335769120576e-12,
+          "valid": 5.842867856209466e-12,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Malla_H": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 5.938777247749272e-12,
+          "test": 9.56255907791359e-12,
+          "valid": 6.314726519462965e-12,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Malla_Q": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 8.465450562766819e-16,
+          "test": 1.2490009027033011e-15,
+          "valid": 1.2906342661267445e-15,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Momentum": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 2.220446049250313e-16,
+          "test": 2.220446049250313e-16,
+          "valid": 1.6653345369377348e-16,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      },
+      "Xavier25": {
+        "matched_rows": 160,
+        "max_absolute_difference": {
+          "train": 3.9065972678997696e-15,
+          "test": 2.0122792321330962e-15,
+          "valid": 1.124100812432971e-15,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      }
+    },
+    "borde.csv": {
+      "Borde": {
+        "matched_rows": 240,
+        "max_absolute_difference": {
+          "train": 5.942718539486691e-12,
+          "test": 8.184258826204882e-12,
+          "test_acc": 0.0
+        },
+        "within_tolerance": true
+      }
+    }
+  },
+  "node_loss_multisets_max_difference": {
+    "initial": 1.074806910139614e-11,
+    "train": 1.7940926522186373e-11,
+    "test": 1.5258683205843226e-11
+  },
+  "all_compared_values_within_tolerance": true
+}

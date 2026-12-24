@@ -1,0 +1,312 @@
+{
+  "equal_updates": [
+    {
+      "method": "Adam",
+      "updates": 300,
+      "forward_passes": 300,
+      "train_loss": 0.05768881766175926,
+      "test_loss": 0.10747477546737202,
+      "test_accuracy": 0.962453125,
+      "train_delta": 0.0,
+      "train_ci": [
+        0.0,
+        0.0
+      ],
+      "test_delta": 0.0,
+      "test_ci": [
+        0.0,
+        0.0
+      ],
+      "median_full_300_update_runtime_ms": 59.53815000009399
+    },
+    {
+      "method": "Malla_H",
+      "updates": 300,
+      "forward_passes": 391,
+      "train_loss": 0.04303213244887381,
+      "test_loss": 0.12194201272219889,
+      "test_accuracy": 0.9613281249999999,
+      "train_delta": -0.014656685212885458,
+      "train_ci": [
+        -0.01697491944609429,
+        -0.01255120945048712
+      ],
+      "test_delta": 0.01446723725482688,
+      "test_ci": [
+        0.011313493138687729,
+        0.01775335235408642
+      ],
+      "median_full_300_update_runtime_ms": 75.96174999991945
+    },
+    {
+      "method": "Azar_H",
+      "updates": 300,
+      "forward_passes": 391,
+      "train_loss": 0.04715180561623581,
+      "test_loss": 0.11887768527127758,
+      "test_accuracy": 0.96075,
+      "train_delta": -0.010537012045523457,
+      "train_ci": [
+        -0.01284248697068948,
+        -0.008342353980408189
+      ],
+      "test_delta": 0.011402909803905539,
+      "test_ci": [
+        0.00827951256732092,
+        0.014712432120158901
+      ],
+      "median_full_300_update_runtime_ms": 76.23945000011645
+    },
+    {
+      "method": "Malla_Q",
+      "updates": 300,
+      "forward_passes": 325,
+      "train_loss": 0.05249353866563657,
+      "test_loss": 0.1116496260382583,
+      "test_accuracy": 0.9617968749999999,
+      "train_delta": -0.0051952789961226915,
+      "train_ci": [
+        -0.007371407573173482,
+        -0.003137743247120557
+      ],
+      "test_delta": 0.004174850570886291,
+      "test_ci": [
+        0.002242889851898372,
+        0.006242620442610985
+      ],
+      "median_full_300_update_runtime_ms": 64.36184999995476
+    },
+    {
+      "method": "Xavier25",
+      "updates": 300,
+      "forward_passes": 325,
+      "train_loss": 0.04541124272852671,
+      "test_loss": 0.11638611521498254,
+      "test_accuracy": 0.961359375,
+      "train_delta": -0.012277574933232555,
+      "train_ci": [
+        -0.015116349116486318,
+        -0.009718002791365022
+      ],
+      "test_delta": 0.008911339747610523,
+      "test_ci": [
+        0.005839668364084021,
+        0.012350504453425485
+      ],
+      "median_full_300_update_runtime_ms": 65.47494999995251
+    },
+    {
+      "method": "Momentum",
+      "updates": 300,
+      "forward_passes": 300,
+      "train_loss": 0.21159378424556913,
+      "test_loss": 0.22677507655658574,
+      "test_accuracy": 0.909796875,
+      "train_delta": 0.15390496658380984,
+      "train_ci": [
+        0.1451139498997207,
+        0.16312657850468895
+      ],
+      "test_delta": 0.11930030108921374,
+      "test_ci": [
+        0.10948152611617709,
+        0.1294600766331665
+      ],
+      "median_full_300_update_runtime_ms": 53.23484999996708
+    }
+  ],
+  "equal_forward_passes": [
+    {
+      "method": "Adam",
+      "updates": 300,
+      "forward_passes": 300,
+      "train_loss": 0.05768881766175926,
+      "test_loss": 0.10747477546737202,
+      "test_accuracy": 0.962453125,
+      "train_delta": 0.0,
+      "train_ci": [
+        0.0,
+        0.0
+      ],
+      "test_delta": 0.0,
+      "test_ci": [
+        0.0,
+        0.0
+      ],
+      "median_full_300_update_runtime_ms": 59.53815000009399
+    },
+    {
+      "method": "Malla_H",
+      "updates": 209,
+      "forward_passes": 300,
+      "train_loss": 0.05422889969926714,
+      "test_loss": 0.10976455972787882,
+      "test_accuracy": 0.9613437499999999,
+      "train_delta": -0.0034599179624921162,
+      "train_ci": [
+        -0.006424026507477505,
+        0.00018849984361462928
+      ],
+      "test_delta": 0.002289784260506812,
+      "test_ci": [
+        -4.3999229107852295e-05,
+        0.004884126429315284
+      ],
+      "median_full_300_update_runtime_ms": 75.96174999991945
+    },
+    {
+      "method": "Azar_H",
+      "updates": 209,
+      "forward_passes": 300,
+      "train_loss": 0.05957092988667082,
+      "test_loss": 0.10969279082134817,
+      "test_accuracy": 0.9618437500000001,
+      "train_delta": 0.001882112224911562,
+      "train_ci": [
+        -0.0009917110157077955,
+        0.005189619889973177
+      ],
+      "test_delta": 0.002218015353976161,
+      "test_ci": [
+        -0.000648214752960681,
+        0.005559107975230104
+      ],
+      "median_full_300_update_runtime_ms": 76.23945000011645
+    },
+    {
+      "method": "Malla_Q",
+      "updates": 275,
+      "forward_passes": 300,
+      "train_loss": 0.0560669694850226,
+      "test_loss": 0.11032636993181266,
+      "test_accuracy": 0.9617812499999999,
+      "train_delta": -0.0016218481767366674,
+      "train_ci": [
+        -0.0042064694414253355,
+        0.0011394213518883358
+      ],
+      "test_delta": 0.002851594464440635,
+      "test_ci": [
+        0.0006348023523459746,
+        0.005401315958336949
+      ],
+      "median_full_300_update_runtime_ms": 64.36184999995476
+    },
+    {
+      "method": "Xavier25",
+      "updates": 275,
+      "forward_passes": 300,
+      "train_loss": 0.04786591811955784,
+      "test_loss": 0.11321627780621508,
+      "test_accuracy": 0.961546875,
+      "train_delta": -0.00982289954220142,
+      "train_ci": [
+        -0.012711636190127707,
+        -0.0071649115205754295
+      ],
+      "test_delta": 0.005741502338843059,
+      "test_ci": [
+        0.0030059790949709866,
+        0.008835548518891942
+      ],
+      "median_full_300_update_runtime_ms": 65.47494999995251
+    },
+    {
+      "method": "Momentum",
+      "updates": 300,
+      "forward_passes": 300,
+      "train_loss": 0.21159378424556913,
+      "test_loss": 0.22677507655658574,
+      "test_accuracy": 0.909796875,
+      "train_delta": 0.15390496658380984,
+      "train_ci": [
+        0.1451139498997207,
+        0.16312657850468895
+      ],
+      "test_delta": 0.11930030108921374,
+      "test_ci": [
+        0.10948152611617709,
+        0.1294600766331665
+      ],
+      "median_full_300_update_runtime_ms": 53.23484999996708
+    }
+  ],
+  "validation": [
+    {
+      "method": "Adam",
+      "median_selected_update": 260.0,
+      "test_loss": 0.10443174679919195,
+      "test_delta": 0.0,
+      "test_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "Malla_H",
+      "median_selected_update": 160.0,
+      "test_loss": 0.10441401213002888,
+      "test_delta": -1.7734669163090197e-05,
+      "test_ci": [
+        -0.0018765753297915392,
+        0.0020055477391864173
+      ]
+    },
+    {
+      "method": "Azar_H",
+      "median_selected_update": 180.0,
+      "test_loss": 0.10468044305666993,
+      "test_delta": 0.00024869625747796713,
+      "test_ci": [
+        -0.0011456985673412505,
+        0.0016742734616323174
+      ]
+    },
+    {
+      "method": "Malla_Q",
+      "median_selected_update": 220.0,
+      "test_loss": 0.10525714362724034,
+      "test_delta": 0.0008253968280483952,
+      "test_ci": [
+        -0.0006315281165748506,
+        0.00226486680753193
+      ]
+    },
+    {
+      "method": "Xavier25",
+      "median_selected_update": 175.0,
+      "test_loss": 0.10431818420861486,
+      "test_delta": -0.00011356259057711372,
+      "test_ci": [
+        -0.0015905245191443532,
+        0.0013863040566261735
+      ]
+    },
+    {
+      "method": "Momentum",
+      "median_selected_update": 300.0,
+      "test_loss": 0.22678840326156094,
+      "test_delta": 0.122356656462369,
+      "test_ci": [
+        0.11274599660988059,
+        0.13221218066268853
+      ]
+    }
+  ],
+  "node_rank": {
+    "mean_spearman_training": 0.9263846153846155,
+    "mean_spearman_test": 0.12511538461538466,
+    "initial_winner_final_rank_1": 16,
+    "trials": 20
+  },
+  "boundary": {
+    "outer_node_winners": 76,
+    "trials": 80,
+    "perimeter_mean_train_loss": 0.043747229085293174,
+    "hessian_minus_perimeter_train_delta": -0.0007150966364193751,
+    "ci": [
+      -0.0016325891774177312,
+      0.00024235270948184308
+    ]
+  }
+}
